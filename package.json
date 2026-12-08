@@ -18,7 +18,7 @@
     "firebase": "^11.3.1",
     "jose": "^5.9.6",
     "multer": "^2.0.0",
-    "nodemailer": "^7.0.4",
+    "nodemailer": "^10.6.4",
     "react": "^19.0.0",
     "react-dom": "^19.0.0",
     "react-router-dom": "^7.1.5"
@@ -26,5 +26,8 @@
   "devDependencies": {
     "@vitejs/plugin-react": "^6.3.1",
     "vite": "^8.4.1"
+  },
+  "overrides": {
+    "@grpc/grpc-js": "^1.14.5"
   }
 }
