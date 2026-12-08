@@ -1198,3 +1198,29 @@ button {
 .attach-menu button:hover {
   background: rgba(168, 85, 247, 0.22);
 }
+
+/* --- extended layout --- */
+.narrow { max-width: 780px; }
+.section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 18px; }
+.section-head h2 { margin: 0; }
+.stack-lg { display: flex; flex-direction: column; gap: 16px; }
+.pill { display: inline-flex; align-items: center; gap: 6px; padding: 3px 10px; border-radius: 999px; font-size: 12px; border: 1px solid var(--line-strong); background: rgba(168, 85, 247, .12); color: var(--neon-soft); }
+.pill.danger { border-color: rgba(248, 113, 113, .5); background: rgba(248, 113, 113, .12); color: #fca5a5; }
+.btn-xs { padding: 5px 10px; font-size: 12px; border-radius: 10px; }
+.btn.danger { color: #fca5a5; border-color: rgba(248, 113, 113, .35); }
+.msg-card { border: 1px solid var(--line); background: var(--card-2); border-radius: 14px; padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
+.tabs { display: flex; gap: 8px; flex-wrap: wrap; margin: 0 0 18px; }
+.tab { padding: 9px 16px; border-radius: 999px; border: 1px solid var(--line); background: transparent; color: var(--muted); cursor: pointer; font: inherit; font-size: 14px; transition: .18s ease; }
+.tab:hover { color: var(--text); border-color: var(--line-strong); }
+.tab.active { color: #0b0413; background: linear-gradient(135deg, var(--neon), var(--neon-bright)); border-color: transparent; font-weight: 600; }
+.table-card { padding: 8px; }
+.table { display: flex; flex-direction: column; }
+.table-row { display: grid; grid-template-columns: 1.4fr 1fr; gap: 12px; align-items: center; padding: 12px 14px; border-radius: 12px; }
+.table-row + .table-row { border-top: 1px solid rgba(168, 85, 247, .12); }
+.table-head { font-size: 12px; letter-spacing: .04em; color: var(--muted); }
+.key-box, .inline-code { font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; background: rgba(10, 4, 19, .8); border: 1px solid var(--line); border-radius: 10px; padding: 8px 10px; word-break: break-all; display: inline-block; }
+.code-card { border: 1px solid var(--line); border-radius: 14px; padding: 12px; background: rgba(10, 4, 19, .55); }
+.code-block { margin: 8px 0 0; overflow-x: auto; font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 12.5px; line-height: 1.65; color: #e9d5ff; white-space: pre; }
+.sso-card { max-width: 540px; margin: 0 auto; }
+.row.wrap { flex-wrap: wrap; }
+@media (max-width: 600px) { .table-row { grid-template-columns: 1fr; } .table-head { display: none; } }
