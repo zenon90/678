@@ -5,7 +5,8 @@ import { useI18n } from '../lib/i18n.jsx';
 import { api, formatDate } from '../lib/api.js';
 import { errorText } from '../lib/errors.js';
 import { PATHS } from '../routes.js';
-import { Copy, Empty, Key, Plus, Trash } from '../components/icons.jsx';
+import { Copy, Key, Plus, Trash } from '../components/icons.jsx';
+import { Empty } from '../components/ui.jsx';
 
 const ORIGIN = typeof window !== 'undefined' ? window.location.origin : 'https://zenon.app';
 

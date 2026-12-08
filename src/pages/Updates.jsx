@@ -8,7 +8,7 @@ import { PATHS } from '../routes.js';
 import PostCard from '../components/PostCard.jsx';
 import { Uploader, readVideoDuration } from '../components/Uploader.jsx';
 import { Empty } from '../components/ui.jsx';
-import { Close, Image as ImageIcon, Link as LinkIcon, Paperclip, Plus, Send } from '../components/icons.jsx';
+import { Close, Image as ImageIcon, Link2 as LinkIcon, Paperclip, Plus, Send } from '../components/icons.jsx';
 
 const MAX_VIDEO_SECONDS = 300;
 
