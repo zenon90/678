@@ -103,7 +103,7 @@ export default function Services() {
           ) : (
             <form className="stack" onSubmit={submit}>
               <label className="field">
-                <span className="label">{t('الاسم', 'Name')�����������������������������������������������������������������������������������������������������������������������������姁; 0m
+                <span className="label">{t('الاسم', 'Name')}</span>
               </label>
               <label className="field">
                 <span className="label">{t('الوصف بالتفصيل', 'Detailed description')}</span>
